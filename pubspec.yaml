@@ -1,0 +1,56 @@
+name: novelity_app
+description: An interactive book reading app with animations, quizzes, and AI features.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase Backend
+  supabase_flutter: ^2.5.0
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # UI & Animation
+  lottie: ^3.1.0
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+
+  # Scanner
+  mobile_scanner: ^5.1.0
+  google_mlkit_text_recognition: ^0.15.1
+  image_picker: ^1.2.1
+
+  # Audio / TTS
+  flutter_tts: ^4.2.5
+
+  # Storage & Local DB
+  shared_preferences: ^2.2.3
+
+  # Utilities
+  uuid: ^4.4.0
+  intl: ^0.19.0
+  audioplayers: ^6.6.0
+  http: ^1.2.2
+
+  fl_chart: ^0.68.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
